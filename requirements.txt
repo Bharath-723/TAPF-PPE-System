@@ -1,0 +1,8 @@
+opencv-python
+ultralytics
+yolov8
+flask
+numpy
+pyttsx3
+playsound
+sqlite3
